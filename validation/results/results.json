@@ -1,0 +1,98 @@
+{
+  "V1": {
+    "passed": true,
+    "criteria": "variance/mean in [0.865, 1.135], |mean - 100| < 1, chi-square p > 0.01; at least 4 of 5 seeds must pass",
+    "seeds": [
+      {
+        "seed": 1,
+        "mean": 99.869,
+        "variance": 105.18302202202203,
+        "var_over_mean": 1.0532099252222615,
+        "chi2_p": 0.3500163565467248,
+        "passed": true
+      },
+      {
+        "seed": 2,
+        "mean": 100.032,
+        "variance": 102.99797397397397,
+        "var_over_mean": 1.0296502516592088,
+        "chi2_p": 0.6588051243719787,
+        "passed": true
+      },
+      {
+        "seed": 3,
+        "mean": 99.57,
+        "variance": 96.0991991991992,
+        "var_over_mean": 0.9651421030350428,
+        "chi2_p": 0.9606466043894877,
+        "passed": true
+      },
+      {
+        "seed": 4,
+        "mean": 99.242,
+        "variance": 100.2777137137137,
+        "var_over_mean": 1.0104362438656385,
+        "chi2_p": 0.9149933149313823,
+        "passed": true
+      },
+      {
+        "seed": 5,
+        "mean": 99.606,
+        "variance": 100.99776176176178,
+        "var_over_mean": 1.0139726699371703,
+        "chi2_p": 0.7982373423034068,
+        "passed": true
+      }
+    ]
+  },
+  "V2": {
+    "passed": true,
+    "agreement": "mean: 98.0% of points |z|<2, max |z| 2.39, sd: 97.6% of points |z|<2, max |z| 2.74",
+    "negative_control": "mean: 21.4% of points |z|<2, max |z| 56.39, sd: 75.8% of points |z|<2, max |z| 6.73",
+    "negative_control_failed_as_it_should": true
+  },
+  "V3": {
+    "passed": true,
+    "checks": {
+      "single run: same seed gives an identical CSV": true,
+      "single run: different seeds give different CSVs": true,
+      "ensemble: same seed gives an identical CSV": true,
+      "ensemble: different seeds give different CSVs": true,
+      "ensemble: run 13 can be repeated on its own": true
+    }
+  },
+  "V4": {
+    "passed": true,
+    "agreement": "mean: 96.8% of points |z|<2, max |z| 2.70, sd: 96.8% of points |z|<2, max |z| 3.32"
+  },
+  "V5": {
+    "passed": true,
+    "all_runs_zero_at_t20": true,
+    "fraction_within_3_se": 1.0
+  },
+  "O1_exact": {
+    "passed": true,
+    "tolerance": 1e-06,
+    "cases": {
+      "Birth\u2013death from 0": 1.105357500819418e-08,
+      "Dimerization 2A \u2192 D": 1.409443363020735e-08,
+      "Event: A = 0 at t = 20": 1.1049457914517106e-08
+    }
+  },
+  "O1_roadrunner": {
+    "passed": true,
+    "tolerance": 1e-05,
+    "cases": {
+      "Six-reaction model": 6.735049790757338e-09,
+      "Gene expression, drug at t = 100": 3.287199062345692e-08,
+      "Dimerization, switch at D > 40": 5.7346078516132354e-08
+    }
+  },
+  "O2": {
+    "passed": true,
+    "linear_fraction_within_3se": 1.0,
+    "linear_passed": true,
+    "nonlinear_fraction_within_3se": 0.12666666666666668,
+    "nonlinear_passed": true
+  }
+}

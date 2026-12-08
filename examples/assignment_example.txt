@@ -1,0 +1,24 @@
+# The example model from Section 2 of the assignment
+
+# Reactions: optional name, reactants -> products, semicolon, rate constant
+J1: A + B -> C; k1
+J2: C -> A + B; k2
+J3: 2 A -> D; k3           # integer stoichiometry
+J4: -> A; k4               # synthesis from nothing
+J5: D -> ; k5              # degradation to nothing
+$X -> A; k6                # $ marks a species whose amount never changes
+
+# Initial amounts (integers: these are molecule counts, not concentrations)
+A = 100
+B = 50
+C = 0
+D = 0
+X = 10
+
+# Rate constants
+k1 = 0.001
+k2 = 0.1
+k3 = 0.0005
+k4 = 2
+k5 = 0.05
+k6 = 0.2

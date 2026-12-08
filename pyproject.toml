@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noisecheck"
+version = "0.2.0"
+description = "Stochastic (Gillespie) and deterministic (ODE) simulation of biochemical models, with validation built in"
+license = { text = "MIT" }
+authors = [{ name = "Wenqi Di" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4", "plotly>=5", "matplotlib>=3.5",
+                "streamlit>=1.35", "python-libsbml>=5.19"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+validation = ["tellurium", "libroadrunner", "antimony"]
+
+[project.scripts]
+noisecheck = "noisecheck.cli:main"
+
+[tool.setuptools]
+packages = ["noisecheck"]
+
+[tool.setuptools.package-data]
+noisecheck = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

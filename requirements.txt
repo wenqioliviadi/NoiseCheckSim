@@ -1,0 +1,9 @@
+# Packages the web page needs (Streamlit Community Cloud installs these).
+# Tellurium is NOT needed to run the app; it is only used for validation test V2.
+numpy>=1.22
+scipy>=1.8
+pandas>=1.4
+matplotlib>=3.5
+plotly>=5
+streamlit>=1.35
+python-libsbml>=5.19

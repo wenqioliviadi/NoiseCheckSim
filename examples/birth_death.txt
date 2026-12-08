@@ -1,0 +1,11 @@
+# Birth-death model used for validation test V1.
+# A is made at a constant rate and each molecule is degraded independently.
+# At steady state A follows a Poisson distribution with mean k1/k2 = 100,
+# so its variance should equal its mean.
+
+birth: -> A; k1
+death: A -> ; k2
+
+A = 0
+k1 = 10
+k2 = 0.1
